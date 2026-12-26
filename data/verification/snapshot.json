@@ -2,18 +2,18 @@
   "version": 1,
   "sources": {
     "site-du": {
-      "contentHash": "ff6529948627758d89c22708d788eefd6ce7f6febd4cd197ac0fa5e5e7883ae4",
+      "contentHash": "576386fa061dfd293d6dcedf78bae953f9f272b39e661a693f438512bd19f077",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.du.ac.bd/"
     },
     "site-ru": {
-      "contentHash": "3586a0707aa2f8a6a8c75ef0a0b0b8752fa67184d33936e18dec186f7d9fe618",
+      "contentHash": "4ce689945d9702a564570abb3751239258f8a9da8241e70aa4dfad70f1419cff",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.ru.ac.bd/"
     },
@@ -21,7 +21,7 @@
       "contentHash": "4d96095f5eb50b91524fcc32c448d6aecb15a34d1bccba73c7f739e7cf94fb74",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.juniv.edu/"
     },
@@ -29,15 +29,15 @@
       "contentHash": "2c0a14e02db0f677fda8b2af877e969d927415b43fbc1460e3b94838161061bb",
       "etag": "\"1d10e347c59692174c991bdb2172477e\"",
       "lastModified": "Thu, 17 Dec 2026 22:40:36 GMT",
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 304,
       "finalUrl": "https://www.ub.ac.bd/"
     },
     "site-buet": {
       "contentHash": "d73728c0bc439a626d7774cb3e6d56cb8eab2d15a4b02072a21028ab81f37b6c",
-      "etag": "\"5d85e7b5d7add1:0\"",
+      "etag": "\"80584a7b5d7add1:0\"",
       "lastModified": "Sun, 22 Nov 2026 08:43:01 GMT",
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.buet.ac.bd/web/"
     },
@@ -53,7 +53,7 @@
       "contentHash": "8373c27ee9fdcb1fab743f2ee28f65d4bd427200b438726d6dad9e2a4bea2710",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.nstu.edu.bd/"
     },
@@ -61,15 +61,15 @@
       "contentHash": "d8493ad1dae7a4d88667089e35cb6dc9450a02cc7656ef6d35fd18275a944026",
       "etag": "\"5445d-uuos/vsLIC9K4BuH7OLZvgmjqPc\"",
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
-      "httpStatus": 200,
+      "checkedAt": "2026-12-26T04:44:10.857Z",
+      "httpStatus": 304,
       "finalUrl": "https://www.just.edu.bd/"
     },
     "site-pust": {
-      "contentHash": "e579024c452021eaa9c4ed72344ba7b6084a4b99e50d815b43f29e5b1aeed74b",
+      "contentHash": "cd9d8f45125e9a8946c5ba899bd983f5a17fa6edfc1ac46439ba0807adfd3a3d",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://pust.ac.bd/"
     },
@@ -77,7 +77,7 @@
       "contentHash": "f9d22dedc5f60a4417af2dfc4a792a1cd86fa98285d80acdcdcd977f278c629b",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.cstu.ac.bd/"
     },
@@ -85,15 +85,15 @@
       "contentHash": "c815bcf4e6623625fbbc60bc1f3a41bff4bfcacd02f95bcc67b76ee568a58985",
       "etag": "\"k8m458y2ex16od\"",
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.sstu.ac.bd/"
     },
     "site-prstu": {
-      "contentHash": "b65ff99d52e4273ccf8d518d7428f36bde55fd87c9328e10caebd02f7a8fd220",
+      "contentHash": "2ccad46ca68bcf6b36e1938c1dd49fa4d90190fd7d2f92aa4f3a1f219136ddd5",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.prstu.ac.bd/"
     },
@@ -114,10 +114,10 @@
       "finalUrl": "https://www.kuriau.edu.bd/"
     },
     "site-bmu-med": {
-      "contentHash": "950dc27c3533b555026881fa73b85f2e29b8118e0eff848a7c17ecb967ed87ad",
+      "contentHash": "d1144cbe5436b648c547c90b0901979d6d1d5f55e0bec6a6bf80c7c34e4ea77d",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.bmu.ac.bd/"
     },
@@ -125,15 +125,15 @@
       "contentHash": "8fde023a91747fd6f64f7703687dfa8685531279e854a380ea7cfdbe74b381e0",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.bup.edu.bd/"
     },
     "site-maru": {
-      "contentHash": "9bb20fa1b2a9db59a4d63ecb5d3fd969ade59ccd832a520024c9a00a2ee9f104",
-      "etag": "\"ml0enj9bnmds2u\"",
+      "contentHash": "d1970e2dbe605363ed73f5cf63f8b78ddf1fe0ed83ea5af03a9fb7960d8f7d28",
+      "etag": "\"onuo7dat4kds3g\"",
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://bmu.edu.bd/"
     },
@@ -173,7 +173,7 @@
       "contentHash": "de75ce4321b0a553bdffc5b8bfdf3a1d0198689e3311947577ad7ce9b25f59be",
       "etag": "\"vmgwscvxrh1dha\"",
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://daffodilvarsity.edu.bd/"
     },
@@ -181,31 +181,31 @@
       "contentHash": "0b8bbb2764969953c9e90bd5cd08a22700b7f5db248c74083a3abb80cc048453",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.uap-bd.edu/"
     },
     "site-ulab": {
-      "contentHash": "9161c217487826da40c9f332587bf18912f45bf54046228db782e94277cb036c",
+      "contentHash": "b7cc8fa8cb371cd5310f373f74b4af57630f36d20f0dfa792c220d480a0b6bc4",
       "etag": null,
-      "lastModified": "Fri, 25 Dec 2026 16:32:49 GMT",
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "lastModified": "Sat, 26 Dec 2026 04:33:07 GMT",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://ulab.edu.bd/"
     },
     "site-iubat": {
-      "contentHash": "82d06389f7bfe6608a83d3357020de2f32cc8ddfc56d7821a8e5817be33ca942",
+      "contentHash": "3c3903f968a49072663f4c3a5748448bc3245a3a631596a058e3d686f29aacd4",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://iubat.edu/"
     },
     "site-iiuc": {
-      "contentHash": "b8a880e03a36def746f65b4f73a7dc83261463c2a681f29165c6dade32400839",
+      "contentHash": "4b4295d28844e0a6ded1cd5e1c6ff2c127dd74e341abe4bbddb7879888082773",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.iiuc.ac.bd/"
     },
@@ -213,7 +213,7 @@
       "contentHash": "dc767723a7d3f5b5c32c4dbbd85ee47ddb4433bd17b7989f7eb3070ff91a5a1f",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://uits.ac.bd/"
     },
@@ -234,18 +234,18 @@
       "finalUrl": "https://lus.ac.bd/"
     },
     "site-eastern": {
-      "contentHash": "25105515930845962f8801f9debc286b666627b30b365f42a99ce04777621fb3",
+      "contentHash": "ac014ea3b7309aed8cadfcea8f9d2069b96a3a6206b6f9edbb33874421563988",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.easternuni.edu.bd/"
     },
     "site-baust": {
-      "contentHash": "eb0f1116e08b6984bae1daa3c9e04c3d316f6dea887646d0e22690ca59409ad1",
+      "contentHash": "a998a25e2c31d5cf1698e1159a24e3d67b2175acfd03285050442fccca95767b",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://baust.edu.bd/"
     },
@@ -253,7 +253,7 @@
       "contentHash": "e87b9829da2edb3900f1a032c59604ab791192a65527a12950b612a8ca9d8fb5",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.stamforduniversity.edu.bd/"
     },
@@ -269,7 +269,7 @@
       "contentHash": "cc5b54cc855203e77d78f1809c72f9d40b5431a129db4f3c0f7ca154f2d4ec03",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.iu.ac.bd/"
     },
@@ -277,7 +277,7 @@
       "contentHash": "b5759f4127512883fcfd959f50128896d90528777e641bb05ba6f356ec4375f1",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.jnu.ac.bd/"
     },
@@ -285,7 +285,7 @@
       "contentHash": "161e56b5625e40e0284165317e729b6dee57844b5777ccd8e5b372a02caf36be",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.cou.ac.bd/"
     },
@@ -293,7 +293,7 @@
       "contentHash": "8e87cc6a2e313993962ca545e327c1e69dd25284f939756f416b0a00dd4b043d",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.jkkniu.edu.bd/"
     },
@@ -301,7 +301,7 @@
       "contentHash": "5e01079eefd5556a9688a501d3049d27df0c4a7fe416e5837d0f0a4d54953985",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.brur.ac.bd/"
     },
@@ -309,7 +309,7 @@
       "contentHash": "7c317b1d29ba2bdc4cee5dbd1cc7d3c4184e8f431c301c630765e2eb9cb3cbed",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.bu.ac.bd/"
     },
@@ -317,31 +317,31 @@
       "contentHash": "0e718159f60cc25a3e6f4ea516fff901577b1057ec88b53738552acc25db57f6",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.rub.ac.bd/"
     },
     "site-neu": {
-      "contentHash": "c9bcbfade3c60a679be867b9a46b4ec32f6205986c1c7b140495c9bb7f43f60d",
+      "contentHash": "84183c6ebec68b82b9fce3396349386a349886ae688ff1db75f3f6b8ab707533",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://neu.ac.bd/"
     },
     "site-ruet": {
-      "contentHash": "a316508822c7bc9830bff94bb163b4c38334ca4625e949adab7d16e667073d16",
+      "contentHash": "6dadee1f14f804a854dbd61d4c99aeede1905b91d9bac69b7a73e57345550df7",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.ruet.ac.bd/"
     },
     "site-duet": {
-      "contentHash": "a802781664acfa60818093c08a25e108103a4932a60fe80efe3fbe540189b617",
+      "contentHash": "c1e3a4c7a70fedcd2038a690121d64f7d179c33f88d68be286f3dc1e0e859eaa",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.duet.ac.bd/"
     },
@@ -349,7 +349,7 @@
       "contentHash": "b0e75f25f29d053eb14897ff2ec3ca1cd20d0f4e8ebbabdb9c062fdd68819467",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.hstu.ac.bd/"
     },
@@ -357,7 +357,7 @@
       "contentHash": "1c2100b47615d050d0103372978600b58cc8a9a0389fe5d56fce5ace15f5daeb",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.pstu.ac.bd/"
     },
@@ -365,7 +365,7 @@
       "contentHash": "d61b540dcb8a722aba35ec6e96dd41181361e7aa1aee638593be0b59718b9ee9",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://gstu.edu.bd/s/"
     },
@@ -373,15 +373,15 @@
       "contentHash": "0b00f85944aade6dd820b48fc2ee77c3d4d88c9a7f8d37d116ecc200b89be591",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://jstu.ac.bd/"
     },
     "site-gau": {
-      "contentHash": "91125c1e209b8e2d1f4515aa5dee6cb6ac2319b68f7710edaea4377cce27a1a5",
+      "contentHash": "c0dbf679ef563be5f22d4b4693667634276da389d94179c5c239560d5d908aba",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://gau.edu.bd/"
     },
@@ -389,7 +389,7 @@
       "contentHash": "8e9df53df5dd1e2a3a2a85d44ac95fca4e87dc16f4fd39208e842cf41d00877d",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.sau.edu.bd/"
     },
@@ -397,7 +397,7 @@
       "contentHash": "647f4e58ddc4b5e931776c6768f81aa3077367fe3429e9a980507cbaafc42999",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.sau.ac.bd/"
     },
@@ -405,7 +405,7 @@
       "contentHash": "d05f8c91f143a0852d3433121c726d9e5129349c1e8e4945b28aa4cc76d028d1",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.hau.ac.bd/"
     },
@@ -413,7 +413,7 @@
       "contentHash": "60e2990d33196e966580cb8f92c1278b63b357435d08b92eda15476877d2b849",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.cmu.edu.bd/"
     },
@@ -426,10 +426,10 @@
       "finalUrl": "https://rmu.ac.bd/"
     },
     "site-aaub": {
-      "contentHash": "42df9638c8e6a0943a85390893f903eabe1815a2c43357c5f17638fee9e1b14f",
+      "contentHash": "ee7faac3f5bc12c5c733238f2758f3c744725d835e2bd28e6559a5f9702bdd60",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.aaub.edu.bd/"
     },
@@ -461,7 +461,7 @@
       "contentHash": "f867640970ca2954fad446358aa88f901c272f1ffbfe322b6118563dae3101b6",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://green.edu.bd/"
     },
@@ -474,10 +474,10 @@
       "finalUrl": "https://www.butex.edu.bd/homepage/"
     },
     "site-uftb": {
-      "contentHash": "03ca8876066139ec646e011dc4ac554819aa74b07c7c6a108209e1cd92274dac",
+      "contentHash": "f5dde6a6de6347bfc2b359038e01093f47d1a306de18cf66746dbad52c611eea",
       "etag": null,
       "lastModified": null,
-      "checkedAt": "2026-12-25T18:22:03.587Z",
+      "checkedAt": "2026-12-26T04:44:10.857Z",
       "httpStatus": 200,
       "finalUrl": "https://www.uftb.ac.bd/"
     },
